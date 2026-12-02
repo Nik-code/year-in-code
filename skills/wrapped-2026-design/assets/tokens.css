@@ -1,0 +1,72 @@
+/* Starter tokens for the Wrapped 2026 design language. An unofficial study: bring your own fonts,
+   name and artwork. Anybody, Figtree and Anton are free stand-ins from Google Fonts:
+   https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,100..900&family=Anton&family=Figtree:wght@400;600;700&display=swap */
+
+:root {
+  color-scheme: dark;
+  /* ground */
+  --w26-ground: #1C1C1C;
+  --w26-ground-deep: #131313;
+  --w26-surface: #242424;
+  /* inks: set --w26-ink per story */
+  --w26-lavender: #9695F6;
+  --w26-lime: #C7E867;
+  --w26-coral: #F5877F;
+  --w26-mint: #A5F2F5;
+  --w26-teal: #45BCC4;
+  --w26-ink: var(--w26-lavender);
+  /* type: swap in licensed faces */
+  --w26-display: "Anybody", "Archivo Expanded", system-ui, sans-serif;
+  --w26-text: "Figtree", "DM Sans", system-ui, sans-serif;
+  --w26-poster: "Anton", "Barlow Condensed", sans-serif;
+  /* motion */
+  --w26-ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --w26-ease-count: cubic-bezier(0.45, 0, 0.2, 1);
+  --w26-rise: 600ms;
+  --w26-fade: 400ms;
+  --w26-stagger: 100ms;
+  --w26-aside-delay: 850ms;
+  --w26-push: 250ms;
+  /* geometry at 440 wide */
+  --w26-margin: 24px;
+  --w26-bar-h: 4px;
+  --w26-pill-h: 48px;
+}
+
+.w26-headline {
+  font: 800 22px/1.2 var(--w26-display);
+  font-stretch: 150%;            /* the web hero uses 156.25% */
+  color: var(--w26-ink);
+  text-align: center;
+  letter-spacing: -0.01em;
+}
+.w26-aside { font: 400 13px/1.45 var(--w26-text); color: var(--w26-ink); text-align: center; }
+.w26-rise  { animation: w26-rise var(--w26-rise) var(--w26-ease-out) both; }
+@keyframes w26-rise { from { opacity: 0; transform: translateY(56px) } }
+@media (prefers-reduced-motion: reduce) { .w26-rise { animation-duration: 1ms } }
+
+/* Grain: monochrome noise over everything, stepped 12 times a second, never tweened. */
+.w26-grain {
+  position: absolute; inset: 0; pointer-events: none; z-index: 5; opacity: .3; mix-blend-mode: overlay;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='g' color-interpolation-filters='sRGB'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3CfeComponentTransfer%3E%3CfeFuncA type='linear' slope='0' intercept='1'/%3E%3C/feComponentTransfer%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E") repeat;
+  background-size: 180px 180px;
+  animation: w26-grain 1s steps(1) infinite;
+}
+@keyframes w26-grain {
+  0%     { background-position:   0px   0px } 8.33%  { background-position: -47px  31px }
+  16.66% { background-position:  83px -59px } 25%    { background-position: -19px  97px }
+  33.33% { background-position: 131px  13px } 41.66% { background-position: -71px -43px }
+  50%    { background-position:  29px 149px } 58.33% { background-position: 109px -89px }
+  66.66% { background-position: -97px  67px } 75%    { background-position:  53px -17px }
+  83.33% { background-position: -139px 113px } 91.66% { background-position:  7px -127px }
+}
+
+/* Band art: a small canvas drawn by assets/bands.js, overhanging the story and blurred soft. */
+.w26-bands { position: absolute; inset: -12px; width: calc(100% + 24px); height: calc(100% + 24px); filter: blur(5px); }
+
+/* Progress bar, then controls: the bar runs for the length of the entrance and the controls fade in after it. */
+.w26-bar { position: absolute; left: 24px; right: 24px; bottom: 36px; height: 4px; border-radius: 2px; background: rgb(255 255 255 / .2); overflow: hidden; animation: w26-out 300ms linear var(--w26-bar, 1.8s) both; }
+.w26-bar i { display: block; height: 100%; background: #fff; transform-origin: left; animation: w26-fill var(--w26-bar, 1.8s) linear both; }
+@keyframes w26-fill { from { transform: scaleX(0) } }
+@keyframes w26-out { to { opacity: 0 } }
+@media (prefers-reduced-motion: reduce) { .w26-grain { animation: none } }
