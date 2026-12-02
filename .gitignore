@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.DS_Store
+.env*
+*.log
+__pycache__/
+.venv/
+
+# your own data never belongs in this repo
+/data/
+/my-year/
