@@ -1,0 +1,10 @@
+{
+  "name": "year-in-code",
+  "description": "Build your own Wrapped-style year in code from git, GitHub and coding-agent logs, plus the design language behind it.",
+  "version": "1.0.0",
+  "author": { "name": "Nik-code" },
+  "homepage": "https://github.com/Nik-code/year-in-code",
+  "repository": "https://github.com/Nik-code/year-in-code",
+  "license": "MIT",
+  "keywords": ["skills", "wrapped", "year-in-review", "git", "github", "claude-code", "codex", "design"]
+}

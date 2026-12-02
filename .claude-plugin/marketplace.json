@@ -1,0 +1,12 @@
+{
+  "name": "year-in-code",
+  "owner": { "name": "Nik-code" },
+  "description": "Year in code: a Wrapped-style recap of your coding year, and the design language behind it.",
+  "plugins": [
+    {
+      "name": "year-in-code",
+      "source": "./",
+      "description": "Two skills: year-in-code builds your recap from local data, wrapped-2026-design documents the look."
+    }
+  ]
+}
