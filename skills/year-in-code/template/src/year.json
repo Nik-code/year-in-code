@@ -1,0 +1,427 @@
+{
+ "sample": true,
+ "name": "Sam",
+ "year": 2026,
+ "totals": {
+  "commits": 2184,
+  "repos": 23,
+  "active_days": 268,
+  "window_days": 365,
+  "prompts": 6454,
+  "tool_calls": 184406,
+  "agent_hours": 742,
+  "ai_coauthored": 512
+ },
+ "first_commit": {
+  "repo": "tidepool",
+  "day": "2 January",
+  "time": "01:14",
+  "hour": 1,
+  "subject": "Fix the thing I broke on New Year's Eve"
+ },
+ "clock": {
+  "peak_hour": 23,
+  "night_commits": 604,
+  "night_prompts": 1391,
+  "night_share": 28,
+  "dawn_share": 6,
+  "weekend_share": 31,
+  "top_weekday": "Thursday",
+  "latest": {
+   "time": "05:42",
+   "day": "19 October",
+   "repo": "kiln",
+   "subject": "Ship the renderer before anyone wakes up"
+  }
+ },
+ "languages": {
+  "count": 11,
+  "rows": [
+   {
+    "name": "TypeScript",
+    "lines": 312480,
+    "repos": 9
+   },
+   {
+    "name": "Python",
+    "lines": 148210,
+    "repos": 7
+   },
+   {
+    "name": "Rust",
+    "lines": 61904,
+    "repos": 3
+   },
+   {
+    "name": "Go",
+    "lines": 28417,
+    "repos": 2
+   },
+   {
+    "name": "Swift",
+    "lines": 17660,
+    "repos": 1
+   },
+   {
+    "name": "Shell",
+    "lines": 6240,
+    "repos": 8
+   }
+  ]
+ },
+ "repos": [
+  {
+   "name": "tidepool",
+   "lane": "Side project",
+   "commits": 812,
+   "active_days": 96,
+   "language": "TypeScript"
+  },
+  {
+   "name": "kiln",
+   "lane": "Open source",
+   "commits": 446,
+   "active_days": 71,
+   "language": "Rust"
+  },
+  {
+   "name": "fieldnotes",
+   "lane": "Personal",
+   "commits": 301,
+   "active_days": 118,
+   "language": "Python"
+  },
+  {
+   "name": "orbit-cli",
+   "lane": "Open source",
+   "commits": 188,
+   "active_days": 39,
+   "language": "Go"
+  },
+  {
+   "name": "paper-lantern",
+   "lane": "Side project",
+   "commits": 142,
+   "active_days": 27,
+   "language": "Swift"
+  },
+  {
+   "name": "dotfiles",
+   "lane": "Personal",
+   "commits": 97,
+   "active_days": 52,
+   "language": "Shell"
+  },
+  {
+   "name": "moss",
+   "lane": "Experiments",
+   "commits": 64,
+   "active_days": 11,
+   "language": "Python"
+  },
+  {
+   "name": "bento",
+   "lane": "Experiments",
+   "commits": 48,
+   "active_days": 9,
+   "language": "TypeScript"
+  },
+  {
+   "name": "harbor",
+   "lane": "Work",
+   "commits": 41,
+   "active_days": 14,
+   "language": "TypeScript"
+  },
+  {
+   "name": "quill",
+   "lane": "Experiments",
+   "commits": 22,
+   "active_days": 6,
+   "language": "Python"
+  }
+ ],
+ "big_day": {
+  "day": "24 October",
+  "commits": 214,
+  "top_repo": "tidepool",
+  "top_repo_commits": 187,
+  "hour_commits": 46,
+  "session_tool_calls": 9318
+ },
+ "heat": {
+  "weekly": [
+   56,
+   52,
+   72,
+   57,
+   82,
+   86,
+   83,
+   123,
+   105,
+   141,
+   117,
+   116,
+   131,
+   142,
+   87,
+   80,
+   86,
+   88,
+   69,
+   60,
+   76,
+   47,
+   5,
+   4,
+   4,
+   68,
+   94,
+   148,
+   129,
+   180,
+   194,
+   164,
+   164,
+   111,
+   101,
+   111,
+   161,
+   174,
+   207,
+   296,
+   334,
+   353,
+   490,
+   483,
+   372,
+   407,
+   346,
+   337,
+   252,
+   156,
+   167,
+   85,
+   82
+  ],
+  "hot_month": "Oct",
+  "streak_days": 61,
+  "gap_days": 19,
+  "busiest_week_commits": 402
+ },
+ "agents": {
+  "list": [
+   {
+    "id": "claude",
+    "name": "Claude Code",
+    "prompts": 4668,
+    "sessions": 931,
+    "hours": 538,
+    "tool_calls": 151022,
+    "first": "9 April",
+    "last": "31 December",
+    "streak": 61,
+    "monthly": [
+     0,
+     0,
+     0,
+     12,
+     96,
+     214,
+     388,
+     512,
+     640,
+     905,
+     1120,
+     781
+    ]
+   },
+   {
+    "id": "codex",
+    "name": "Codex",
+    "prompts": 1786,
+    "sessions": 402,
+    "hours": 204,
+    "tool_calls": 33384,
+    "first": "3 January",
+    "last": "22 September",
+    "streak": 18,
+    "monthly": [
+     118,
+     164,
+     232,
+     301,
+     356,
+     288,
+     190,
+     96,
+     41,
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "switch_month": "Jul",
+  "models": [
+   {
+    "name": "Opus 5.5",
+    "tool": "Claude Code",
+    "output": 48210334,
+    "count": 61204,
+    "count_label": "Replies",
+    "cached": 21400000000,
+    "share": 44.8
+   },
+   {
+    "name": "Sonnet 5.5",
+    "tool": "Claude Code",
+    "output": 27904112,
+    "count": 38840,
+    "count_label": "Replies",
+    "cached": 9800000000,
+    "share": 25.9
+   },
+   {
+    "name": "GPT-5.5",
+    "tool": "Codex",
+    "output": 16388020,
+    "count": 4120,
+    "count_label": "Turns",
+    "cached": 3100000000,
+    "share": 15.2
+   },
+   {
+    "name": "Fable 5.2",
+    "tool": "Claude Code",
+    "output": 9120448,
+    "count": 7302,
+    "count_label": "Replies",
+    "cached": 2600000000,
+    "share": 8.5
+   },
+   {
+    "name": "Haiku 5.5",
+    "tool": "Claude Code",
+    "output": 6014870,
+    "count": 22118,
+    "count_label": "Replies",
+    "cached": 740000000,
+    "share": 5.6
+   }
+  ],
+  "tools": [
+   {
+    "name": "Bash",
+    "calls": 84210
+   },
+   {
+    "name": "Read",
+    "calls": 31877
+   },
+   {
+    "name": "Edit",
+    "calls": 14302
+   },
+   {
+    "name": "Grep",
+    "calls": 9120
+   },
+   {
+    "name": "Write",
+    "calls": 6044
+   }
+  ],
+  "openers": [
+   [
+    "okay",
+    688
+   ],
+   [
+    "can",
+    541
+   ],
+   [
+    "why",
+    402
+   ],
+   [
+    "let's",
+    377
+   ],
+   [
+    "please",
+    290
+   ]
+  ],
+  "manners": {
+   "please": 1204,
+   "thanks": 37,
+   "interruptions": 418
+  },
+  "median_words": 19
+ },
+ "github": {
+  "since": "2017",
+  "yearly": {
+   "2017": 4,
+   "2018": 61,
+   "2019": 143,
+   "2020": 388,
+   "2021": 512,
+   "2022": 406,
+   "2023": 318,
+   "2024": 611,
+   "2025": 940,
+   "2026": 2311
+  },
+  "contributions": 2311,
+  "prs_merged": 164,
+  "repos_created": 9
+ },
+ "launches": [
+  {
+   "name": "tidepool",
+   "tag": "v1.0",
+   "label": "Shipped",
+   "date": "14 March",
+   "fact": "A tide tracker that finally left localhost."
+  },
+  {
+   "name": "kiln",
+   "tag": "v0.4",
+   "label": "Open source",
+   "date": "2 June",
+   "fact": "A static site renderer, 1,200 stars in its first month."
+  },
+  {
+   "name": "orbit-cli",
+   "tag": "v2.0",
+   "label": "Rewrite",
+   "date": "28 August",
+   "fact": "Rewritten in Go. Starts in 4 ms now."
+  },
+  {
+   "name": "fieldnotes",
+   "tag": "daily",
+   "label": "Habit",
+   "date": "All year",
+   "fact": "118 days of notes, most of them after midnight."
+  },
+  {
+   "name": "paper-lantern",
+   "tag": "TestFlight",
+   "label": "Beta",
+   "date": "9 November",
+   "fact": "A reading app, in the hands of 40 testers."
+  }
+ ],
+ "status": {
+  "id": "night"
+ },
+ "quote": {
+  "text": "It works on my machine, and now on yours.",
+  "note": "From a commit message in October"
+ }
+}
